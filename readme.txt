@@ -1,0 +1,1 @@
+This mod adds the ability to auto-track and notify players about loot cycling - wiki: https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLootCyclingDetection
